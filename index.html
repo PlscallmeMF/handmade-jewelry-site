@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>拾光手作饰品</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <span class="brand-mark"></span>
+        <span>拾光手作饰品</span>
+      </a>
+      <nav class="nav-links" aria-label="主要导航">
+        <a href="#gallery">作品</a>
+        <a href="#about">关于</a>
+        <a href="#order">下单</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">一件一件慢慢做出来的小饰品</p>
+          <h1 id="hero-title">把日常里的光，留在耳畔和腕间。</h1>
+          <p class="intro">
+            这里收集我亲手制作的耳环、项链和手链。每一件都会保留手作的细节和轻微差异，
+            适合喜欢温柔、独特、不容易撞款饰品的人。
+          </p>
+          <div class="hero-actions">
+            <a class="hero-link primary-link" href="#gallery">看作品</a>
+            <a class="hero-link text-link" href="#order">联系下单</a>
+          </div>
+        </div>
+
+        <aside class="hero-board" aria-label="作品预览占位">
+          <div class="preview-piece preview-large">
+            <img src="assets/hero-jewelry.png" alt="手作饰品与材料的示意图" />
+          </div>
+          <div class="preview-piece preview-small top">
+            <img src="assets/hero-earrings-angle.png" alt="耳环不同角度示意图" />
+            <span>耳环</span>
+          </div>
+          <div class="preview-piece preview-small bottom">
+            <img src="assets/hero-bracelet-angle.png" alt="手链不同角度示意图" />
+            <span>手链</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section intro-band" id="about" aria-labelledby="about-title">
+        <div>
+          <p class="section-kicker">ABOUT</p>
+          <h2 id="about-title">关于我的手作</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            我是一个慢热、细腻，也很在意生活质感的人。比起追逐很快变化的流行，我更喜欢观察材质本身的光泽、重量和触感，
+            再把珍珠、贝母、天然石、琉璃和细小金属件组合成适合日常佩戴的小饰品。
+          </p>
+          <p>
+            对我来说，手作不是简单地把材料串联起来，而是在克制和温柔之间找到平衡：让一件饰品能陪人走进通勤、约会、旅行和普通的一天。
+            如果你看到喜欢的款式，也可以联系我沟通颜色、长度或礼物包装。
+          </p>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">COLLECTION</p>
+            <h2 id="gallery-title">作品展示</h2>
+          </div>
+        </div>
+
+        <div class="category-tabs" role="tablist" aria-label="作品分类">
+          <button class="category-tab active" type="button" data-filter="all">全部</button>
+          <button class="category-tab" type="button" data-filter="earrings">耳环</button>
+          <button class="category-tab" type="button" data-filter="necklaces">项链</button>
+          <button class="category-tab" type="button" data-filter="bracelets">手链</button>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-category="earrings">
+            <div class="product-image mint image-lift-earring">
+              <img src="assets/earrings-moonlight.png" alt="月光贝母耳环示意图" />
+            </div>
+            <div class="wear-gallery">
+              <img src="assets/wear-earrings-moonlight-close.png" alt="月光贝母耳环佩戴近景" />
+              <img src="assets/wear-earrings-moonlight-wide.png" alt="月光贝母耳环佩戴远景" />
+            </div>
+            <div class="product-body">
+              <div class="tag-row">
+                <span class="tag-label">耳环</span>
+                <span class="price-tag">¥128</span>
+              </div>
+              <h3>月光贝母耳环</h3>
+              <p>淡水珍珠与贝母光泽搭配，轻盈不压耳，适合通勤和约会。</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="earrings">
+            <div class="product-image blush image-lift-earring">
+              <img src="assets/earrings-blush-glass.png" alt="雾粉琉璃耳坠示意图" />
+            </div>
+            <div class="wear-gallery">
+              <img src="assets/wear-earrings-blush-close.png" alt="雾粉琉璃耳坠佩戴近景" />
+              <img src="assets/wear-earrings-blush-wide.png" alt="雾粉琉璃耳坠佩戴远景" />
+            </div>
+            <div class="product-body">
+              <div class="tag-row">
+                <span class="tag-label">耳环</span>
+                <span class="price-tag">¥96</span>
+              </div>
+              <h3>雾粉琉璃耳坠</h3>
+              <p>低饱和粉色琉璃珠，带一点透明感，适合柔和色系穿搭。</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="necklaces">
+            <div class="product-image jade image-lift-high">
+              <img src="assets/necklace-celadon.png" alt="青瓷碎光项链示意图" />
+            </div>
+            <div class="wear-gallery">
+              <img src="assets/wear-necklace-celadon-close.png" alt="青瓷碎光项链佩戴近景" />
+              <img src="assets/wear-necklace-celadon-wide.png" alt="青瓷碎光项链佩戴远景" />
+            </div>
+            <div class="product-body">
+              <div class="tag-row">
+                <span class="tag-label">项链</span>
+                <span class="price-tag">¥168</span>
+              </div>
+              <h3>青瓷碎光项链</h3>
+              <p>细链配半透明绿色坠饰，锁骨处有很安静的光泽。</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="necklaces">
+            <div class="product-image pearl">
+              <img src="assets/necklace-pearl-flower.png" alt="珍珠小花短链示意图" />
+            </div>
+            <div class="wear-gallery">
+              <img src="assets/wear-necklace-pearl-close.png" alt="珍珠小花短链佩戴近景" />
+              <img src="assets/wear-necklace-pearl-wide.png" alt="珍珠小花短链佩戴远景" />
+            </div>
+            <div class="product-body">
+              <div class="tag-row">
+                <span class="tag-label">项链</span>
+                <span class="price-tag">¥188</span>
+              </div>
+              <h3>珍珠小花短链</h3>
+              <p>用小颗珍珠围出花形，长度可以按颈围微调。</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="bracelets">
+            <div class="product-image linen">
+              <img src="assets/bracelet-linen-knot.png" alt="亚麻结绳手链示意图" />
+            </div>
+            <div class="wear-gallery">
+              <img src="assets/wear-bracelet-linen-close.png" alt="亚麻结绳手链佩戴近景" />
+              <img src="assets/wear-bracelet-linen-wide.png" alt="亚麻结绳手链佩戴远景" />
+            </div>
+            <div class="product-body">
+              <div class="tag-row">
+                <span class="tag-label">手链</span>
+                <span class="price-tag">¥118</span>
+              </div>
+              <h3>亚麻结绳手链</h3>
+              <p>棉麻绳与小银珠组合，轻便耐看，也适合叠戴。</p>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="bracelets">
+            <div class="product-image tea">
+              <img src="assets/bracelet-tea-crystal.png" alt="茶晶细珠手链示意图" />
+            </div>
+            <div class="wear-gallery">
+              <img src="assets/wear-bracelet-tea-close.png" alt="茶晶细珠手链佩戴近景" />
+              <img src="assets/wear-bracelet-tea-wide.png" alt="茶晶细珠手链佩戴远景" />
+            </div>
+            <div class="product-body">
+              <div class="tag-row">
+                <span class="tag-label">手链</span>
+                <span class="price-tag">¥138</span>
+              </div>
+              <h3>茶晶细珠手链</h3>
+              <p>暖茶色晶珠和金色小隔片，温柔但有一点复古感。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="order-section" id="order" aria-labelledby="order-title">
+        <div>
+          <p class="section-kicker">ORDER</p>
+          <h2 id="order-title">喜欢哪一件，可以来找我</h2>
+          <p>
+            下单时告诉我作品名称、想要的颜色或长度，我会和你确认细节、制作时间和寄送方式。
+          </p>
+        </div>
+        <div class="contact-card">
+          <span class="contact-label">联系方式</span>
+          <div class="contact-list" aria-label="联系方式">
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" role="img">
+                  <path d="M9.2 6.2c-3.8 0-6.8 2.4-6.8 5.4 0 1.7 1 3.2 2.5 4.2l-.5 2 2.3-1.2c.8.3 1.6.4 2.5.4 3.8 0 6.8-2.4 6.8-5.4s-3-5.4-6.8-5.4Z" />
+                  <path d="M14.8 10.2c3.2.2 5.8 2.3 5.8 5 0 1.4-.8 2.7-2 3.6l.4 1.7-2-1c-.7.2-1.4.3-2.2.3-2.8 0-5.2-1.6-5.8-3.8 3.9-.1 7-2.5 7-5.6v-.2Z" />
+                  <circle cx="7.1" cy="10.9" r=".7" />
+                  <circle cx="11.2" cy="10.9" r=".7" />
+                </svg>
+              </span>
+              <div>
+                <span>微信</span>
+                <strong>123456789</strong>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" role="img">
+                  <path d="M7.2 3.8 9.6 8c.4.8.3 1.6-.4 2.2l-1 1c1.3 2.4 3.2 4.3 5.6 5.6l1-1c.6-.6 1.5-.8 2.2-.4l4.2 2.4c.7.4 1 1.2.7 1.9-.6 1.4-1.8 2.5-3.4 2.5C9.3 22.2 1.8 14.7 1.8 5.5c0-1.6 1-2.8 2.5-3.4.8-.3 1.6 0 1.9.7Z" />
+                </svg>
+              </span>
+              <div>
+                <span>手机号</span>
+                <strong>123456789</strong>
+              </div>
+            </div>
+          </div>
+          <p>看到喜欢的作品，可以直接联系我确认细节和制作时间。</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>拾光手作饰品</span>
+      <span>手作饰品展示页</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
